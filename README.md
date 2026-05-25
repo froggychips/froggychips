@@ -1,6 +1,19 @@
 # froggychips
 
-Self-taught. Day job: SRE on a live game backend that fails loudly when I'm wrong. Off-hours: getting 8 GB Macs to do more than they were sold for, plumbing Claude Code into things it probably shouldn't touch yet, and trying to make MCP boring.
+Self-taught SRE building small, sharp infrastructure tools for noisy systems: Kubernetes, MCP, local AI, and low-RAM Apple Silicon.
+
+## Current focus
+
+- KG-first SRE automation
+- MCP supply-chain safety
+- Local AI on Apple Silicon
+
+## Active projects
+
+- **[sre-ai-copilot](https://github.com/froggychips/sre-ai-copilot)** — KG-first SRE intelligence layer: AlertManager → topology/deploy/pod-event enrichment → Discord incidents with blast radius, NATS impact, pod trail, owners, and daily digests.
+- **[mcp-skills-vault](https://github.com/froggychips/mcp-skills-vault)** — registry + supply-chain integrity gate for MCP servers. 112 pinned/vetted entries with sha512/sha256/Docker-digest pins, 4 advisory feeds, offline-first. Make MCP boring.
+- **[mcp-trace](https://github.com/froggychips/mcp-trace)** — stdio flight recorder for MCP servers. Logs JSON-RPC metadata to local SQLite so you can see what a tool actually did.
+- **[tweai](https://github.com/froggychips/tweai)** — AI reply assistant for X (Twitter). Open-source Chrome extension that drafts replies in your voice — 8 personas, smart thread context, tweet translator. OpenAI, Grok, Gemini. BYOK, no subscription, nothing routed through a middleman.
 
 ## Froggy ecosystem
 
@@ -17,13 +30,6 @@ Four repos built around one idea: a private local LLM daemon that knows what's o
 Claude Code ←—MCP—→ froggy-mcp ←—socket—→ Froggy daemon (screen, OCR, local LLM, transcripts)
 Claude Code ←—MCP—→ froggy-sre ←—socket (primary) / API (fallback)—→ incident analysis report
 ```
-
-## Other projects
-
-- **[sre-ai-copilot](https://github.com/froggychips/sre-ai-copilot)** — KG-first SRE intelligence layer: AlertManager → topology/deploy/pod-event enrichment → Discord incidents with blast radius, NATS impact, pod trail, owners, and daily digests.
-- **[mcp-skills-vault](https://github.com/froggychips/mcp-skills-vault)** — registry + supply-chain integrity gate for MCP servers. 112 pinned/vetted entries with sha512/sha256/Docker-digest pins, 4 advisory feeds, offline-first. Make MCP boring.
-- **[mcp-trace](https://github.com/froggychips/mcp-trace)** — stdio flight recorder for MCP servers. Logs JSON-RPC metadata to local SQLite so you can see what a tool actually did.
-- **[tweai](https://github.com/froggychips/tweai)** — AI reply assistant for X (Twitter). Open-source Chrome extension that drafts replies in your voice — 8 personas, smart thread context, tweet translator. OpenAI, Grok, Gemini. BYOK, no subscription, nothing routed through a middleman.
 
 ## Older security work
 

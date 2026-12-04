@@ -14,6 +14,7 @@ Self-taught SRE building small, sharp infrastructure tools for noisy systems: Ku
 - **[mcp-skills-vault](https://github.com/froggychips/mcp-skills-vault)** — registry + supply-chain integrity gate for MCP servers. 112 pinned/vetted entries with sha512/sha256/Docker-digest pins, 4 advisory feeds, offline-first. Make MCP boring.
 - **[mcp-trace](https://github.com/froggychips/mcp-trace)** — stdio flight recorder for MCP servers. Logs JSON-RPC metadata to local SQLite so you can see what a tool actually did.
 - **[tweai](https://github.com/froggychips/tweai)** — AI reply assistant for X (Twitter). Open-source Chrome extension that drafts replies in your voice — 8 personas, smart thread context, tweet translator. OpenAI, Grok, Gemini. BYOK, no subscription, nothing routed through a middleman.
+- **[froggotchi](https://github.com/froggychips/froggotchi)** — a cozy tamagotchi Chrome extension: a sleepy frog that eats the tabs you close, lives on a new-tab pond, keeps you company in 25‑minute focus sessions and slowly raises a family — froglets can be gifted to friends. Manifest V3, zero dependencies, everything drawn on canvas, nothing leaves your browser. 🐸🪷
 
 ## Froggy ecosystem
 

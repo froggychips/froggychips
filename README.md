@@ -10,7 +10,7 @@ Self-taught SRE building small, sharp infrastructure tools for noisy systems: Ku
 
 ## Active projects
 
-- **[sre-ai-copilot](https://github.com/froggychips/sre-ai-copilot)** — KG-first SRE intelligence layer: AlertManager → topology/deploy/pod-event enrichment → Discord incidents with blast radius, NATS impact, pod trail, owners, and daily digests.
+- **[sre-ai-copilot](https://github.com/froggychips/sre-ai-copilot-public)** — KG-first SRE intelligence layer: AlertManager → topology/deploy/pod-event enrichment → Discord incidents with blast radius, NATS impact, pod trail, owners, and daily digests.
 - **[mcp-skills-vault](https://github.com/froggychips/mcp-skills-vault)** — registry + supply-chain integrity gate for MCP servers. 112 pinned/vetted entries with sha512/sha256/Docker-digest pins, 4 advisory feeds, offline-first. Make MCP boring.
 - **[mcp-trace](https://github.com/froggychips/mcp-trace)** — stdio flight recorder for MCP servers. Logs JSON-RPC metadata to local SQLite so you can see what a tool actually did.
 - **[tweai](https://github.com/froggychips/tweai)** — AI reply assistant for X (Twitter). Open-source Chrome extension that drafts replies in your voice — 8 personas, smart thread context, tweet translator. OpenAI, Grok, Gemini. BYOK, no subscription, nothing routed through a middleman.
